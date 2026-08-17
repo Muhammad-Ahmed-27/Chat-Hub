@@ -15,3 +15,6 @@ node server.js
 Open http://localhost:3000
 
 Mobile test: http://192.168.100.87:3000
+
+
+Different Network IP Address:https://roundness-cedar-trickery.ngrok-free.dev
